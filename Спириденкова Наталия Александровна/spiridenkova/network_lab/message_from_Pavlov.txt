@@ -1,0 +1,22 @@
+hostname 
+cat > message.txt << EOF
+Привет от Павлова Матвея Евгеньевича!
+Это сообщение от пользователя student
+cat > message.txt << EOF
+hostname 
+cat > message.txt << EOF
+Привет от Павлова Матвея Евгеньевича!
+Это сообщение от пользователя student, с компьютера medphys-204-11.
+Сообщение находится в директории &(pwd)
+cat > message.txt << EOF
+hostname 
+cat > message.txt << EOF
+Привет от Павлова Матвея Евгеньевича!
+Это сообщение от пользователя student
+cat > message.txt << EOF
+hostname 
+cat > message.txt << EOF
+Привет от Павлова Матвея Евгеньевича!
+Это сообщение от пользователя student, с компьютера medphys-204-11.
+Сообщение находится в директории /home/student/network_lab.
+Сегодняшняя дата: ()
